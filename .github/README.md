@@ -6,7 +6,7 @@
 
 ---
 
-> **Archived.** I'm not working on this fork anymore.
+> **Archived.** I made this to send changes to the original, and I'm not working on any more of them here.
 
 This is my fork of [apple-notes-mcp](https://github.com/sweetrb/apple-notes-mcp) by sweetrb, which lets Claude and other AI apps search, read and edit Apple Notes on a Mac.
 
